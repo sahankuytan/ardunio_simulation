@@ -1,0 +1,16 @@
+*{box-sizing:border-box}
+#board{width:100%;height:auto;display:block;background:#102236;border-radius:14px}
+#board text{font:12px system-ui;fill:#172940;text-anchor:middle}
+#board .white{fill:white}
+#board .current{stroke:#ffdf46;stroke-width:4;stroke-dasharray:3 13;animation:travel .72s linear infinite;fill:none;stroke-linecap:round}
+@keyframes travel{to{stroke-dashoffset:-32}}
+#board.paused .current{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){#board .current{animation:none}}
+figure{margin:0;overflow:auto}
+@media(max-width:620px){#board{min-width:620px}body{margin:8px}section{padding:10px}h1{font-size:1.55rem}}
+button,input,select{min-height:44px;max-width:100%}
+button,summary{cursor:pointer}
+details{margin:12px 0;line-height:1.7}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+#test button{margin:5px}
+output,#result{color:#7cebd8}
